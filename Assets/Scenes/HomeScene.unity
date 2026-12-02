@@ -146,15 +146,15 @@ RectTransform:
   m_GameObject: {fileID: 361800796}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.6939527, y: 0.7156471, z: 0.86743}
+  m_LocalScale: {x: 0.5958139, y: 0.61444026, z: 0.744758}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1408017607}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -1}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0.33529663, y: -0.16180038}
+  m_SizeDelta: {x: -1.1254, y: -2.7284}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &361800798
 MonoBehaviour:
@@ -203,7 +203,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30.7
+  m_fontSize: 30.1
   m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -242,7 +242,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 0, w: -0.000020983007}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -347,7 +347,7 @@ GameObject:
   - component: {fileID: 504043628}
   - component: {fileID: 504043627}
   m_Layer: 5
-  m_Name: Text (TMP) (1)
+  m_Name: GameTitle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -589,7 +589,7 @@ GameObject:
   - component: {fileID: 1324678421}
   - component: {fileID: 1324678420}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: AssignmentTitle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -797,7 +797,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1819994296}
+      - m_Target: {fileID: 1819994298}
         m_TargetAssemblyTypeName: MenuManager, Assembly-CSharp
         m_MethodName: goToGame
         m_Mode: 1
@@ -964,8 +964,8 @@ Transform:
   m_GameObject: {fileID: 1530699633}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 30.017136, y: -47.37614, z: 0}
-  m_LocalScale: {x: 0.6225681, y: 0.6225681, z: 0.6225681}
+  m_LocalPosition: {x: 119.3, y: -20.192, z: 0}
+  m_LocalScale: {x: 0.90870035, y: 0.90870035, z: 0.90870035}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1408017607}
@@ -1055,7 +1055,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1819994297}
-  - component: {fileID: 1819994296}
+  - component: {fileID: 1819994298}
   m_Layer: 0
   m_Name: MenuManager
   m_TagString: Untagged
@@ -1063,18 +1063,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1819994296
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1819994295}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e9711852f250b47e18d60cf53fa6bfe7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MenuManager
 --- !u!4 &1819994297
 Transform:
   m_ObjectHideFlags: 0
@@ -1090,6 +1078,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1819994298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1819994295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9711852f250b47e18d60cf53fa6bfe7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuManager
 --- !u!1 &1835247840
 GameObject:
   m_ObjectHideFlags: 0

@@ -8,12 +8,13 @@ using UnityEngine.SceneManagement;
 public class MenuManager : MonoBehaviour
 {
 
+
     public void goToGame()
     {
-
-        FindAnyObjectByType<LoadingManager>().LoadScene("GameScene");
-
+        SceneManager.LoadScene("GameScene");
     }
+
+
 
 
 
