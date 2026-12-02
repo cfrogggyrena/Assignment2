@@ -1,65 +1,114 @@
 using System;
 using Unity.Behavior;
 using UnityEngine;
-using Action = Unity.Behavior.Action;
-using Unity.Properties;
 using UnityEngine.AI;
+using Unity.Properties;
+using Action = Unity.Behavior.Action;
 
 [Serializable, GeneratePropertyBag]
-[NodeDescription(name: "PatrolStateAction", story: "Makes npc [patrol] towards waypoints", category: "Action", id: "225ded6bf3084876e0ab440d1f9b9b3e")]
+[NodeDescription(
+    name: "PatrolStateAction",
+    story: "Patrol between waypoints",
+    category: "Action",
+    id: "225ded6bf3084876e0ab440d1f9b9b3e")]
 public partial class PatrolStateAction : Action
 {
-    [SerializeReference] public BlackboardVariable<PatrolState> Patrol;
-    [SerializeReference] public BlackboardVariable<PatrolState> CurrentState;
-    [SerializeReference] public BlackboardVariable<int> CurrentWaypoint;
-    [SerializeReference] public BlackboardVariable<GameObject> WaypointContainer;
+    private BehaviorGraphAgent behaviorGraphAgent;
+
+    private BlackboardVariable<GameObject> npc;
+    private BlackboardVariable<GameObject> waypointContainer;
+    private BlackboardVariable<int> currentWaypoint;
+    private BlackboardVariable<PatrolState> state;
+
     private NavMeshAgent agent;
     private Animator animator;
-    private static readonly int SpeedHash = Animator.StringToHash("Speed");
 
-    //waypoints lists
     private Transform[] points;
+
+    private static readonly int SpeedHash =
+        Animator.StringToHash("Speed");
 
     protected override Status OnStart()
     {
-        agent = GameObject.GetComponent<NavMeshAgent>();
-        animator = GameObject.GetComponent<Animator>();
+        behaviorGraphAgent =
+            GameObject.GetComponent<BehaviorGraphAgent>();
 
-        GameObject container = WaypointContainer.Value;
+        behaviorGraphAgent.BlackboardReference
+            .GetVariable<GameObject>("NPC", out npc);
 
-        points = container.GetComponentsInChildren<Transform>();
+        behaviorGraphAgent.BlackboardReference
+            .GetVariable<GameObject>("WaypointContainer", out waypointContainer);
 
-        if (points.Length > 1)
-        {
-            agent.SetDestination(
-                points[CurrentWaypoint.Value + 1].position);
-        }
+        behaviorGraphAgent.BlackboardReference
+            .GetVariable<int>("CurrentWaypoint", out currentWaypoint);
+
+        behaviorGraphAgent.BlackboardReference
+            .GetVariable<PatrolState>("Patrol", out state);
+
+        if (npc == null || npc.Value == null)
+            return Status.Failure;
+
+        if (waypointContainer == null || waypointContainer.Value == null)
+            return Status.Failure;
+
+        agent =
+            npc.Value.GetComponent<NavMeshAgent>();
+
+        animator =
+            npc.Value.GetComponent<Animator>();
+
+        points =
+            waypointContainer.Value.GetComponentsInChildren<Transform>();
+
+        if (points.Length < 2)
+            return Status.Failure;
+
+        int targetIndex =
+            Mathf.Clamp(currentWaypoint.Value + 1,
+                        1,
+                        points.Length - 1);
+
+        agent.SetDestination(
+            points[targetIndex].position);
 
         return Status.Running;
     }
 
     protected override Status OnUpdate()
     {
-        animator.SetFloat(SpeedHash, agent.velocity.magnitude);
+        if (agent == null)
+            return Status.Failure;
 
-        if (!agent.pathPending &&
-            agent.remainingDistance < 1f)
+        if (animator != null)
         {
-            CurrentWaypoint.Value++;
-
-            if (CurrentWaypoint.Value >= points.Length - 1)
-            {
-                CurrentWaypoint.Value = 0;
-
-                CurrentState.Value =
-                    PatrolState.Wait;
-            }
-            else
-            {
-                agent.SetDestination(
-                    points[CurrentWaypoint.Value + 1].position);
-            }
+            animator.SetFloat(
+                SpeedHash,
+                agent.velocity.magnitude);
         }
+
+        if (agent.pathPending)
+            return Status.Running;
+
+        if (agent.remainingDistance > 1f)
+            return Status.Running;
+
+        currentWaypoint.Value++;
+
+        if (currentWaypoint.Value >= points.Length - 1)
+        {
+            currentWaypoint.Value = 0;
+
+            //debug timeeee *cries*
+            Debug.Log("Switching to WAIT");
+            Debug.Log(state == null);
+
+            state.Value = PatrolState.Wait;
+
+            return Status.Success;
+        }
+
+        agent.SetDestination(
+            points[currentWaypoint.Value + 1].position);
 
         return Status.Running;
     }
@@ -68,4 +117,3 @@ public partial class PatrolStateAction : Action
     {
     }
 }
-
