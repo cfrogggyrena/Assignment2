@@ -640,6 +640,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 4331
   m_Size: {x: -3.265625, y: 15.708403, z: -42.563477}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -929,8 +930,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 293755714}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.28813934, y: -0.05322224, z: 0.016041676, w: 0.95597374}
-  m_LocalPosition: {x: -13.1015625, y: 6.8, z: -13.5}
+  m_LocalRotation: {x: 0.5444641, y: 0.011772867, z: -0.00764297, w: 0.8386667}
+  m_LocalPosition: {x: -14.050781, y: 14.09, z: -13.5546875}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -958,7 +959,7 @@ MonoBehaviour:
       Size: {x: 0.8, y: 0.8}
       Offset: {x: 0, y: 0}
   CenterOnActivate: 1
-  TargetOffset: {x: -14.6, y: -2.16, z: -0.07}
+  TargetOffset: {x: 0.04, y: -3.49, z: 1.74}
   Damping: {x: 0.5, y: 0.5}
   Lookahead:
     Enabled: 0
@@ -983,7 +984,7 @@ MonoBehaviour:
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
-  FollowOffset: {x: -13.1, y: 6.8, z: -13.5}
+  FollowOffset: {x: -0.18, y: 14, z: -6.05}
 --- !u!114 &293755718
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1004,7 +1005,7 @@ MonoBehaviour:
   m_StreamingVersion: 20241001
   m_LegacyPriority: 0
   Target:
-    TrackingTarget: {fileID: 1053135450}
+    TrackingTarget: {fileID: 3827226}
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
@@ -1399,6 +1400,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 6101
   m_Size: {x: -45.429688, y: 0, z: 39.19336}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -1739,6 +1741,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 2112
   m_Size: {x: 2.359375, y: 4.4767704, z: -1.6298828}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -2061,6 +2064,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 3282
   m_Size: {x: 5.9960938, y: 4.464041, z: 8.204102}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -4160,8 +4164,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 704385387}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.3146037, y: 0.021700062, z: -0.0071941977, w: 0.94894785}
-  m_LocalPosition: {x: 4.4882812, y: 5.33, z: -19.59961}
+  m_LocalRotation: {x: 0.5136157, y: -0.008790461, z: 0.005262395, w: 0.85795915}
+  m_LocalPosition: {x: 13.5078125, y: 10.71, z: -14.78418}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4189,7 +4193,7 @@ MonoBehaviour:
       Size: {x: 0.8, y: 0.8}
       Offset: {x: 0, y: 0}
   CenterOnActivate: 1
-  TargetOffset: {x: 4.81, y: 0.11, z: -12.6}
+  TargetOffset: {x: -0.15, y: -12.86, z: 8.43}
   Damping: {x: 0.65, y: 0.5}
   Lookahead:
     Enabled: 0
@@ -4214,7 +4218,7 @@ MonoBehaviour:
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
-  FollowOffset: {x: 4.49, y: 5.33, z: -19.6}
+  FollowOffset: {x: 0.11, y: 10.62, z: -4.15}
 --- !u!114 &704385391
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4235,7 +4239,7 @@ MonoBehaviour:
   m_StreamingVersion: 20241001
   m_LegacyPriority: 0
   Target:
-    TrackingTarget: {fileID: 1053135450}
+    TrackingTarget: {fileID: 2017932813}
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
@@ -4570,6 +4574,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 5257
   m_Size: {x: 3.4765625, y: 3.7570405, z: -14.311523}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -5484,6 +5489,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 5258
   m_Size: {x: -45.472656, y: 15.624972, z: 2.4179688}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -5833,8 +5839,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 862497652}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.31460372, y: 0.021700067, z: -0.0071942015, w: 0.9489478}
-  m_LocalPosition: {x: 4.4882812, y: 5.33, z: -19.59961}
+  m_LocalRotation: {x: 0.5136158, y: -0.008790461, z: 0.005262394, w: 0.85795915}
+  m_LocalPosition: {x: 13.5078125, y: 10.71, z: -14.78418}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6065,6 +6071,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 5281
   m_Size: {x: 28.941406, y: 4.410642, z: -5.5908203}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -7193,6 +7200,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 3282
   m_Size: {x: 5.9960938, y: 4.464041, z: 8.204102}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -9993,6 +10001,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 4331
   m_Size: {x: -3.265625, y: 15.708403, z: -42.563477}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -10604,6 +10613,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 5557
   m_Size: {x: 2.5429688, y: 1.9890591, z: -11.216797}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -11533,6 +11543,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 1461
   m_Size: {x: 3.4023438, y: 2.7629108, z: -2.9121094}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -49635,6 +49646,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 5258
   m_Size: {x: -45.472656, y: 15.624972, z: 2.4179688}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -49906,6 +49918,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1751677912}
+  - component: {fileID: 1751677913}
   m_Layer: 0
   m_Name: CameraManager
   m_TagString: Untagged
@@ -49928,6 +49941,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1751677913
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1751677911}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d02d2a312c3d242469202d0e880d195b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraController
+  cameras:
+  - {fileID: 293755714}
+  - {fileID: 704385387}
+  currentCameraIndex: 0
 --- !u!1 &1831772282
 GameObject:
   m_ObjectHideFlags: 0
@@ -50462,7 +50491,7 @@ Transform:
   m_GameObject: {fileID: 1938523205}
   serializedVersion: 2
   m_LocalRotation: {x: -0.055493284, y: -0.017374853, z: 0.0009658201, w: -0.99830747}
-  m_LocalPosition: {x: 37028.55, y: 1.04, z: -8251.14}
+  m_LocalPosition: {x: 37028.86, y: 0.7, z: -8248.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -50655,7 +50684,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6aefb4e4dec4a4978a0f8875399615ca, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 37019.85
+      value: 37028.32
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6aefb4e4dec4a4978a0f8875399615ca, type: 3}
       propertyPath: m_LocalPosition.y
@@ -50663,7 +50692,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6aefb4e4dec4a4978a0f8875399615ca, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -8247.32
+      value: -8243.97
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6aefb4e4dec4a4978a0f8875399615ca, type: 3}
       propertyPath: m_LocalRotation.w
