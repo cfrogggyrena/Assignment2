@@ -115,7 +115,7 @@ MonoBehaviour:
   - rid: 8769775166940774826
   - rid: 8769775166940774942
   - rid: 8769775166940774943
-  m_VersionTimestamp: 639317928644368850
+  m_VersionTimestamp: 639318489302310620
   m_SerializedVersion: 3
   m_DebugInfo: {fileID: 2386956937731564351}
   m_RuntimeGraph: {fileID: 1979428011612601540}
@@ -129,8 +129,7 @@ MonoBehaviour:
   m_NodeModelsInfo:
   - Name: On Start
     Story: 
-    RuntimeTypeString: Unity.Behavior.Start, Unity.Behavior, Version=0.0.0.0, Culture=neutral,
-      PublicKeyToken=null
+    RuntimeTypeString: Unity.Behavior.Start, Unity.Behavior, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
     RuntimeTypeID:
       m_Value0: 3335272451348827663
       m_Value1: 11549843281177505721
@@ -139,23 +138,20 @@ MonoBehaviour:
     IsPlaceholder: 0
   - Name: Switch
     Story: 
-    RuntimeTypeString: Unity.Behavior.SwitchComposite, Unity.Behavior, Version=0.0.0.0,
-      Culture=neutral, PublicKeyToken=null
+    RuntimeTypeString: Unity.Behavior.SwitchComposite, Unity.Behavior, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
     RuntimeTypeID:
       m_Value0: 7697158487413557231
       m_Value1: 14836087705204215232
     Variables:
     - Name: EnumVariable
       Type:
-        m_SerializableType: Unity.Behavior.BlackboardVariable, Unity.Behavior, Version=0.0.0.0,
-          Culture=neutral, PublicKeyToken=null
+        m_SerializableType: Unity.Behavior.BlackboardVariable, Unity.Behavior, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       Tooltip: 
     NamedChildren: []
     IsPlaceholder: 0
   - Name: PatrolStateAction
-    Story: Makes npc patrol towards waypoints
-    RuntimeTypeString: PatrolStateAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
-      PublicKeyToken=null
+    Story: Patrol between waypoints
+    RuntimeTypeString: PatrolStateAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
     RuntimeTypeID:
       m_Value0: 8523072136379456802
       m_Value1: 4511370009410579424
@@ -164,8 +160,7 @@ MonoBehaviour:
     IsPlaceholder: 0
   - Name: WaitStateAction
     Story: Makes npc wait for 5 seconds
-    RuntimeTypeString: WaitStateAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
-      PublicKeyToken=null
+    RuntimeTypeString: WaitStateAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
     RuntimeTypeID:
       m_Value0: 13454963126989985500
       m_Value1: 17755792760479707077
@@ -198,8 +193,7 @@ MonoBehaviour:
         PortModels:
         - rid: 8769775166940774672
         NodeType:
-          m_SerializableType: Unity.Behavior.Start, Unity.Behavior, Version=0.0.0.0,
-            Culture=neutral, PublicKeyToken=null
+          m_SerializableType: Unity.Behavior.Start, Unity.Behavior, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
         NodeTypeID:
           m_Value0: 3335272451348827663
           m_Value1: 11549843281177505721
@@ -229,8 +223,7 @@ MonoBehaviour:
         - rid: 8769775166940774944
         - rid: 8769775166940774945
         NodeType:
-          m_SerializableType: Unity.Behavior.SwitchComposite, Unity.Behavior, Version=0.0.0.0,
-            Culture=neutral, PublicKeyToken=null
+          m_SerializableType: Unity.Behavior.SwitchComposite, Unity.Behavior, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
         NodeTypeID:
           m_Value0: 7697158487413557231
           m_Value1: 14836087705204215232
@@ -252,8 +245,7 @@ MonoBehaviour:
       data:
         FieldName: EnumVariable
         Type:
-          m_SerializableType: System.Enum, mscorlib, Version=4.0.0.0, Culture=neutral,
-            PublicKeyToken=b77a5c561934e089
+          m_SerializableType: System.Enum, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
         LocalValue:
           rid: 8769775166940774691
         LinkedVariable:
@@ -277,8 +269,7 @@ MonoBehaviour:
         - rid: 8769775166940774804
         - rid: 8769775166940774805
         NodeType:
-          m_SerializableType: PatrolStateAction, Assembly-CSharp, Version=0.0.0.0,
-            Culture=neutral, PublicKeyToken=null
+          m_SerializableType: PatrolStateAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
         NodeTypeID:
           m_Value0: 8523072136379456802
           m_Value1: 4511370009410579424
@@ -314,8 +305,7 @@ MonoBehaviour:
         - rid: 8769775166940774827
         - rid: 8769775166940774828
         NodeType:
-          m_SerializableType: WaitStateAction, Assembly-CSharp, Version=0.0.0.0,
-            Culture=neutral, PublicKeyToken=null
+          m_SerializableType: WaitStateAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
         NodeTypeID:
           m_Value0: 13454963126989985500
           m_Value1: 17755792760479707077
@@ -474,7 +464,7 @@ MonoBehaviour:
         BlackboardGroupReferences: []
         Root:
           rid: 8769775166940774987
-        m_VersionTimestamp: 639317928644368850
+        m_VersionTimestamp: 639318489302310620
     - rid: 8769775166940774674
       type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
